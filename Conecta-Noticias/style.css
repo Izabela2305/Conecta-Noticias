@@ -451,3 +451,203 @@ footer {
     }
 
 }
+/* ==========================================
+   NOVO VISUAL - SOBRE O CONECTA NOTÍCIAS
+========================================== */
+
+.about-section {
+    background: linear-gradient(135deg, #eaf0ff, #f8fbff);
+    padding: 80px 0 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-section .section-title {
+    font-size: 2.2rem;
+    margin-bottom: 22px;
+    color: #111827;
+}
+
+.about-section p {
+    color: #475569;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.about-section img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(17, 24, 39, 0.18);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-section img:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 40px rgba(17, 24, 39, 0.25);
+}
+
+.about-section .btn {
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.about-section .btn:hover {
+    transform: translateY(-3px);
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+/* ==========================================
+   NOVO VISUAL - CONTATO
+========================================== */
+
+#contato {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+.contact-box {
+    background: white;
+    padding: 45px;
+    border-radius: 22px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.09) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.13) !important;
+}
+
+.contact-box h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.contact-box .text-muted {
+    line-height: 1.7;
+}
+
+.contact-box .form-label {
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.contact-box .form-control {
+    padding: 14px;
+    border: 1px solid #dbe2ea;
+    border-radius: 11px;
+    background-color: #f8fafc;
+    transition: 0.3s;
+}
+
+.contact-box .form-control:focus {
+    background-color: white;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.contact-box textarea {
+    resize: vertical;
+}
+
+.contact-box button[type="submit"] {
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-box button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(37, 99, 235, 0.2);
+}
+
+/* ==========================================
+   ANIMAÇÕES SUAVES
+========================================== */
+
+.about-section,
+.contact-box {
+    animation: aparecerSuave 0.8s ease both;
+}
+
+@keyframes aparecerSuave {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 55px 0 !important;
+    }
+
+    .about-section .section-title {
+        font-size: 1.8rem;
+    }
+
+    .about-section img {
+        height: 280px;
+    }
+
+    .contact-box {
+        padding: 28px 22px;
+    }
+
+    #contato {
+        padding-top: 50px !important;
+        padding-bottom: 50px !important;
+    }
+}
+
+/* ==========================================
+   EFEITOS EXTRAS NAS NOTÍCIAS
+========================================== */
+
+/* Card principal em destaque */
+.destaque-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.destaque-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.16) !important;
+}
+
+/* Zoom suave nas imagens dos cards */
+.noticia-card .card-img-top {
+    transition: transform 0.45s ease;
+}
+
+.noticia-card:hover .card-img-top {
+    transform: scale(1.04);
+}
+
+/* Animação dos botões Leia mais */
+.noticia-card .btn-primary,
+.destaque-card .btn-primary {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noticia-card .btn-primary:hover,
+.destaque-card .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(37, 99, 235, 0.25);
+}
